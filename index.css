@@ -702,8 +702,9 @@ a {
 /* Contact Card */
 .contact-card {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
   gap: 32px;
   padding: 48px;
   border-radius: var(--radius);
@@ -887,6 +888,7 @@ a {
   .contact-card {
     flex-direction: column;
     text-align: center;
+    align-items: center;
     padding: 36px 24px;
   }
 
