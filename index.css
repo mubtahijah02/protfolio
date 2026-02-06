@@ -730,6 +730,38 @@ a {
   flex-wrap: wrap;
 }
 
+.contact-social {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.social-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.03);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.social-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: var(--ink);
+}
+
+.social-icon:hover {
+  border-color: var(--accent);
+  background: rgba(139, 92, 246, 0.1);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(139, 92, 246, 0.2);
+}
+
 /* Footer */
 .site-footer {
   padding: 40px 0 80px;
@@ -890,6 +922,10 @@ a {
     text-align: center;
     align-items: center;
     padding: 36px 24px;
+  }
+
+  .contact-social {
+    justify-content: center;
   }
 
   .section h2::after {
